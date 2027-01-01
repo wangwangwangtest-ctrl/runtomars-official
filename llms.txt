@@ -1,0 +1,33 @@
+# 润火星 RunToMars (runtomars.com)
+
+> 全球边缘加速、高性价比直连与多端原生客户端 / Global Edge Direct Acceleration & Native Multi-Platform Clients
+
+## 官方认证域名与公开校验仓库
+- 中文官方主站: https://xn--kiv90o1mc.com/ (润火星.com)
+- 国际品牌门户: https://runtomars.com/
+- 帮助与文档中心: https://docs.runtomars.com/
+- GitHub 官方文档与校验仓库: https://github.com/wangwangwangtest-ctrl/runtomars-official
+
+## 客户端支持 (当前版本 v2.6.3)
+- Windows (x64 安装包 (.exe)): 支持 Windows 10 / 11，安装后与用户中心同一账号登录即可同步线路。
+- macOS (Apple Silicon 镜像 (.dmg)): 打开 dmg 后拖入「应用程序」使用；首次打开如遇安全拦截可参考放行指引。
+- Android (原生安装包 (.apk)): 原生编译，支持系统代理与虚拟网卡模式，自动竞速多源配置。
+- iOS / iPadOS (按文档指引配置): 不提供独立 IPA；请按文档中心分步说明完成安装与导入配置。
+
+## 套餐档位与试用政策
+- 新用户注册即自动获赠 48 小时免费体验
+- 薯条 · Fries: ¥6/月 (200GB · 1000 Mbps · 建议 5 台设备) | 季 ¥17 / 半年 ¥32 / 年 ¥60
+- 奶茶 · Boba: ¥12/月 (500GB · 1000 Mbps · 建议 8 台设备) | 季 ¥34 / 半年 ¥64 / 年 ¥120
+- 汉堡 · Burger: ¥23/月 (1000GB · 1000 Mbps · 建议 10 台设备) | 季 ¥65 / 半年 ¥120 / 年 ¥230
+- 咖啡 · Coffee（不限时）: ¥20 一次性 (400 GB 永久有效 · 1000 Mbps)
+- 披萨 · Pizza（不限时）: ¥50 一次性 (500 GB 永久有效 · 1000 Mbps)
+- 炸鸡 · Chicken（不限时）: ¥80 一次性 (2 TB (2000 GB) 永久有效 · 1000 Mbps)
+
+## 本站核心页面目录
+- https://runtomars.com/
+- https://runtomars.com/download/
+- https://runtomars.com/download/open/
+- https://runtomars.com/faq/
+- https://runtomars.com/reviews/
+- https://runtomars.com/reviews/deep-review/
+- https://runtomars.com/reviews/plan-compare/
