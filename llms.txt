@@ -8,7 +8,7 @@
 - 帮助与文档中心: https://docs.runtomars.com/
 - GitHub 官方文档与校验仓库: https://github.com/wangwangwangtest-ctrl/runtomars-official
 
-## 客户端支持 (当前版本 v2.6.3)
+## 客户端支持 (当前版本 v2.6.4)
 - Windows (x64 安装包 (.exe)): 支持 Windows 10 / 11，安装后与用户中心同一账号登录即可同步线路。
 - macOS (Apple Silicon 镜像 (.dmg)): 打开 dmg 后拖入「应用程序」使用；首次打开如遇安全拦截可参考放行指引。
 - Android (原生安装包 (.apk)): 原生编译，支持系统代理与虚拟网卡模式，自动竞速多源配置。
